@@ -21,8 +21,8 @@ export default defineConfig({
   },
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Manrope",
+      provider: fontProviders.google(),
       cssVariable: "--font-manrope",
       weights: [400, 700],
       styles: ["normal"],
